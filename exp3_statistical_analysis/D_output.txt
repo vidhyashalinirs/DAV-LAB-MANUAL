@@ -1,0 +1,12 @@
+Comparison of Univariate Analysis Results (Mean values):
+                          UCI Mean  Pima Mean     UCI Std    Pima Std
+Glucose                   120.3900  129.14000   32.863629   30.476691
+BloodPressure              69.2800   69.85000   19.311419   20.415569
+SkinThickness              23.7500   20.29000   16.167916   15.323643
+Insulin                    90.6400   89.41000  121.812699  128.141974
+BMI                        32.4140   31.13400    9.369982    7.876871
+DiabetesPedigreeFunction    0.5081    0.49964    0.364155    0.329650
+Age                        32.3100   34.96000   11.010275   12.431566
+
+Linear Regression R² Scores: UCI - 0.0754, Pima - 0.0081
+Logistic Regression Accuracy: UCI - 75.00%, Pima - 85.00%

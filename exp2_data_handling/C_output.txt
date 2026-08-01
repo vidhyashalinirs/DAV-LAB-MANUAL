@@ -1,0 +1,21 @@
+     App        Category  Rating  ...  Last Updated Current Ver   Android Ver
+0  App 1     PHOTOGRAPHY     4.6  ...    2018-06-16       2.2.8    4.2 and up
+1  App 2  ART_AND_DESIGN     3.0  ...    2018-05-12       2.2.3    4.2 and up
+2  App 3    PRODUCTIVITY     3.2  ...    2018-08-10       1.2.4    4.2 and up
+3  App 4           TOOLS     4.7  ...    2018-04-25       4.6.7    4.4 and up
+4  App 5  ART_AND_DESIGN     4.6  ...    2018-02-08       3.0.3  4.0.3 and up
+
+[5 rows x 13 columns] 
+       Product  Price  Quantity
+0      Laptop   1000         5
+1  Smartphone    800         8
+2      Tablet    500        10
+3  Headphones    100        15 
+     Country  Region
+0   Algeria  AFRICA
+1    Angola  AFRICA
+2     Benin  AFRICA
+3  Botswana  AFRICA
+4   Burkina  AFRICA
+
+Saved processed_text.csv and processed_excel.xlsx

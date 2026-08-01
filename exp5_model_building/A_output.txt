@@ -1,0 +1,5 @@
+UCI Diabetes Dataset - Linear Regression Results:
+R² Score: -0.1225, MSE: 92.3653, MAE: 8.7841
+
+Pima Indians Diabetes Dataset - Linear Regression Results:
+R² Score: 0.0848, MSE: 174.4669, MAE: 11.3757

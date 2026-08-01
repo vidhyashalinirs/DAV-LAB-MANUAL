@@ -1,0 +1,6 @@
+
+ANOVA Results:
+                F-statistic   P-value
+Glucose           3.811266  0.052319
+BloodPressure     0.041141  0.839475
+BMI               1.093421  0.296989

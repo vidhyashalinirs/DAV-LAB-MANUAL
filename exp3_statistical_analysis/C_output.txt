@@ -1,0 +1,4 @@
+
+UCI Diabetes Dataset - Multiple Regression R² Score: 0.1755
+
+Pima Indians Diabetes Dataset - Multiple Regression R² Score: -0.1326

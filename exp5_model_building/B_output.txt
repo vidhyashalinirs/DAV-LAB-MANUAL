@@ -1,0 +1,7 @@
+UCI Diabetes Dataset - Logistic Regression Results:
+Accuracy: 0.9000, Precision: 1.0000, Recall: 0.7500, F1 Score: 0.8571
+
+Pima Indians Diabetes Dataset - Logistic Regression Results:
+Accuracy: 0.9000, Precision: 0.8571, Recall: 0.8571, F1 Score: 0.8571
+
+Saved confusion_matrices.png

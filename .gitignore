@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+processed_text.csv
+processed_excel.xlsx
+filtered_data.csv
+.ipynb_checkpoints/
